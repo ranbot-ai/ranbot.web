@@ -1,6 +1,6 @@
 # RanBOT Labs
 
-> Free, open-source AI tools for the everyday web. A Shanghai studio (RanBOT Labs / ranbot-ai) that builds small Chrome extensions, web apps, and CLIs that turn noisy web content into clean, usable data. No accounts or paywalls for most tools.
+> Multi-agent platform for the everyday web, from RanBOT Labs (ranbot-ai) in Shanghai. Define workflows in natural language and let agents handle the execution. Includes 13 free, open-source AI tools: Chrome extensions, web apps, a Mac app, and CLIs. No accounts or paywalls for most tools.
 
 - Site: https://ranbot.online/
 - GitHub: https://github.com/ranbot-ai/
@@ -9,6 +9,7 @@
 
 ## Products
 
+- [LoopX](https://loopx.ranbot.online/): Mac app that runs scheduled AI agents to work through issues, email and meetings, then hands you the result to approve. Uses your own AI CLI. Source: https://github.com/encoreshao/loop-x
 - [RanBOTer](https://viewer.ranbot.online/): AI browsing companion. Search and extract normalized web data; copy or export it. Chrome extension: https://chromewebstore.google.com/detail/ranboter/nmdmfikkicpdphdnjgnhogdmeclobfjg
 - [Nexus Tab](https://ranbot.online/projects/nexus-tab/index.html): Chrome new-tab productivity extension
 - [Bookmark Dashboard](https://ranbot.online/projects/bookmark-dashboard/index.html): Chrome bookmark organizer
@@ -24,10 +25,10 @@
 
 ## Facts for citation
 
-- All 12 products are free; no subscriptions.
+- All 13 products are free; no subscriptions.
 - Four Chrome extensions: RanBOTer, Nexus Tab, Bookmark Dashboard, RanBOT AI Summarizer.
-- Most other products are web apps. NLM Unwatermark is a Python CLI (macOS, Windows, Linux).
-- RanBOT AI Summarizer is the only tool that needs configuration (the user's OpenAI API key). No account is required for the others.
+- LoopX is a Mac app (MIT). Most other products are web apps. NLM Unwatermark is a Python CLI (macOS, Windows, Linux).
+- RanBOT AI Summarizer needs the user's OpenAI API key. LoopX needs an AI CLI such as Claude Code or Codex, plus the services the user connects. No account is required for the others.
 - Source for each product is public on GitHub.
 - Location: Shanghai, China.
 

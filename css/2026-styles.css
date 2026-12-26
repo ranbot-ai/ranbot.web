@@ -509,9 +509,9 @@ a.btn.nav-cta {
   gap: 24px;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 992px) {
   .featured-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -602,7 +602,7 @@ a.btn.nav-cta {
 
 @media (min-width: 1200px) {
   .catalog {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 24px;
   }
 }
